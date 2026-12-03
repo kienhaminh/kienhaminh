@@ -1,17 +1,12 @@
 # Kien Ha
 
-**Software engineer · AI researcher**
+**Full-stack engineer · AI researcher**
 
-I build software products and study AI for healthcare as a master's student at Chonnam National University. I'm especially interested in how AI agents use tools, how to evaluate their work, and how to make their answers traceable to evidence.
+I have 7+ years of software development experience and 1+ year in AI research. I enjoy figuring out what users need, turning ideas into working software, and improving products based on feedback. As a team lead, I've helped shape system architecture and worked with developers and testers to solve performance and usability problems.
+
+I'm pursuing a master's in AI Convergence at Chonnam National University, where I study causal discovery, graph learning, and explainable AI. My applied work focuses on AI agents.
 
 [Portfolio](https://kienha.dev/) · [Blog](https://blog.kienha.dev/) · [Learning](https://learn.kienha.dev/ai-engineering-tu-goc) · [LinkedIn](https://www.linkedin.com/in/haminhkien/)
-
-## Selected work
-
-- **[RushDino](https://github.com/kienhaminh/rush_dino)**: a personal project for working with AI coding agents.
-- **[TriadCare](https://github.com/kienhaminh/triadcare)**: research code exploring how AI agents can pass evidence from home monitoring and health records to a clinician for review.
-
-I write in Vietnamese about AI tools, how to use them, and the ideas behind them.
 
 ## 2026 GitHub Wrapped
 
